@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+    color-scheme: light;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Placeholder file to satisfy Vite entry point.
+   If you add Tailwind/utility styles, extend them here. */
